@@ -2,16 +2,6 @@
 
 A plain HTML/CSS/JS portfolio site. No build step, no dependencies — open it and it works.
 
-## Before you push this
-
-1. Make sure `Abdullah_Khan_Resume.pdf` is in this folder — both
-   "Download résumé" buttons (hero + Résumé section) already link to it
-   by that exact name.
-2. Check the project list in the "Projects" section matches what you want
-   shown.
-3. Optional: add a photo. Drop an image file (e.g. `photo.jpg`) into this
-   folder and reference it in the hero section if you want a headshot.
-
 ## Run it locally
 
 ```bash
